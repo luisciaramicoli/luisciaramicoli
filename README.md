@@ -74,6 +74,19 @@ Meu portfólio interativo em 3D, reunindo trajetória, stack e projetos.
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [Segunda Tela](https://github.com/luisciaramicoli/segunda-tela)
+Transforma um tablet Android em monitor estendido no Linux (GNOME/Wayland), por USB ou Wi-Fi, com toque e som.
+
+- Vídeo **H.264 com NVENC** no PC e decodificação por hardware no Android
+- Pareamento por **QR Code** no modo Wi-Fi
+
+`Python` `Kotlin` `GStreamer` `PipeWire` `Linux`
+
+</td>
+</tr>
 </table>
 
 ---
@@ -106,7 +119,6 @@ Meu portfólio interativo em 3D, reunindo trajetória, stack e projetos.
 ## GitHub stats
 
 <div align="center">
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=luisciaramicoli&show_icons=true&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=22c55e&text_color=c9d1d9&count_private=true" alt="GitHub Stats" />
 <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=luisciaramicoli&layout=compact&hide_border=true&bg_color=0d1117&title_color=4ade80&text_color=c9d1d9&langs_count=8" alt="Top Languages" />
 
 <br><br>
@@ -123,8 +135,6 @@ Meu portfólio interativo em 3D, reunindo trajetória, stack e projetos.
 <div align="center">
 
 > *"A tecnologia só tem valor real quando transforma e melhora a vida das pessoas."*
-
-<img src="https://komarev.com/ghpvc/?username=luisciaramicoli&label=Visitas&color=22c55e&style=flat-square&labelColor=0d1117" alt="Visitas" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14532d,100:0d1117&height=110&section=footer" />
 
