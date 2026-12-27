@@ -7,7 +7,7 @@
 
 <a href="https://www.linkedin.com/in/luis-ciaramicoli/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=4ade80" alt="LinkedIn"/></a>
 <a href="mailto:luisgustavobonfim996@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=4ade80" alt="Email"/></a>
-<a href="https://portifolio-gamma-three-98.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0d1117?style=for-the-badge&logo=vercel&logoColor=4ade80" alt="Portfólio"/></a>
+<a href="https://luisciaramicoli.github.io/Portifolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0d1117?style=for-the-badge&logo=github&logoColor=4ade80" alt="Portfólio"/></a>
 
 </div>
 
