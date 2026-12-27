@@ -68,9 +68,9 @@ Pesquisa FAPESP: curadoria automatizada de artigos científicos e recuperação 
 <td width="50%" valign="top">
 
 ### [Portfólio](https://github.com/luisciaramicoli/Portifolio)
-Meu portfólio interativo em 3D, reunindo trajetória, stack e projetos.
+Meu portfólio, com trajetória, projetos e reconhecimentos.
 
-`React` `Three.js` `Vercel`
+`React` `Vite`
 
 </td>
 </tr>
